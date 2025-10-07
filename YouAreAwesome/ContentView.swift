@@ -19,11 +19,12 @@ struct ContentView: View {
             Text(message)
                 .font(.largeTitle)
                 .fontWeight(.heavy)
-                .foregroundStyle(.red)
+                .foregroundStyle(.green)
             Button("Click Me!") {
                 message = "Awesome!"
             }
         }
+        // New stuff here!
         .padding()
         
     }
